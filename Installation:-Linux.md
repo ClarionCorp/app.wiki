@@ -1,7 +1,7 @@
 > [!Warning]
 > All builds will only be downloadable from GitHub or ClarionCorp.net. Downloading from any other source cannot be trusted without checking its hash. If you don't know what that means, trash it and download it from one of those two sources instead.
 
-### Setup
+# Setup
 Before starting, please make sure Omega Strikers is installed to the default location. (`~/.steam/steamapps/`). The app doesn't work on Linux on separate drives or locations yet. If you haven't changed your install directory, don't worry about this.
 
 First, we'll want to prime our game to work with the UE4SS modloader. Open Steam, right click on Omega Strikers in the sidebar, then click **Properties**. In the launch options, paste or add these launch arguments:
@@ -10,7 +10,7 @@ WINEDLLOVERRIDES="dwmapi=n,b" %command%
 ```
 Then close that popup and continue below.
 
-### Downloading
+# Downloading
 Next, visit the [Releases](https://github.com/ClarionCorp/app/releases/latest) page, then scroll down and expand **Assets** if it isn't already. Depending on what Distro you are on depends what version to use. If you want the portable version, use `.AppImage`. If you want to install, use `.deb` or `.rpm` based on your distro below.
 | Distro  | Version             |
 | ------- | ------------------- |

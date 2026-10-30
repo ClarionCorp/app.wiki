@@ -1,5 +1,7 @@
 > [!Warning]
-> All builds will only be downloadable from GitHub or ClarionCorp.net. Downloading from any other source cannot be trusted without checking its hash. If you don't know what that means, trash it and download it from one of those two sources instead.
+> All public builds will only be downloadable from GitHub or ClarionCorp.net. Downloading from any other source cannot be trusted without checking its hash. If you don't know what that means, trash it and download it from one of those two sources instead.
+>
+> (Bleeding Edge previews can only be found in the CC Discord under `#bleeding-edge`)
 
 # Downloading
 So on Windows, you will want to visit the [Releases](https://github.com/ClarionCorp/app/releases/latest) page, then scroll down and expand **Assets** if it isn't already. Find the entry for **AiMiApp-xxxx.exe**, and click on its name to download it.

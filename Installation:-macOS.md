@@ -10,7 +10,7 @@ Once OS is installed, we'll need to add an override DLL. Click on your Bottle, t
 
 
 # App Setup
-Next, visit the [Releases](https://github.com/ClarionCorp/app/releases/latest) page, then scroll down and expand **Assets** if it isn't already. Download the `.dmg` file and place it in your Applications folder.
+Next, visit the [Releases](https://github.com/ClarionCorp/app/releases/latest) page, then scroll down and expand **Assets** if it isn't already. Download the `.dmg` file, then open it. It should prompt you to place the AiMiApp in your Applications folder.
 
 Once open, if prompted, you'll want to select `OmegaStrikers.exe` in `~/Library/Application Support/CrossOver/Bottles/Omega Strikers/drive_c/Program Files (x86)/Steam/steamapps/common/OmegaStrikers`. Then you should be good to go!
 

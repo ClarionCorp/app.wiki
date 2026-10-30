@@ -1,5 +1,7 @@
 > [!Warning]
-> All builds will only be downloadable from GitHub or ClarionCorp.net. Downloading from any other source cannot be trusted without checking its hash. If you don't know what that means, trash it and download it from one of those two sources instead.
+> All public builds will only be downloadable from GitHub or ClarionCorp.net. Downloading from any other source cannot be trusted without checking its hash. If you don't know what that means, trash it and download it from one of those two sources instead.
+>
+> (Bleeding Edge previews can only be found in the CC Discord under `#bleeding-edge`)
 
 # Setup
 Before starting, please make sure Omega Strikers is installed to the default location. (`~/.steam/steamapps/`). The app doesn't work on Linux on separate drives or locations yet. If you haven't changed your install directory, don't worry about this.

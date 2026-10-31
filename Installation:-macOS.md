@@ -12,7 +12,17 @@ Once OS is installed, we'll need to add an override DLL. Click on your Bottle, t
 # App Setup
 Next, visit the [Releases](https://github.com/ClarionCorp/app/releases/latest) page, then scroll down and expand **Assets** if it isn't already. Download the `.dmg` file, then open it. It should prompt you to place the AiMiApp in your Applications folder.
 
-Once open, if prompted, you'll want to select `OmegaStrikers.exe` in `~/Library/Application Support/CrossOver/Bottles/Omega Strikers/drive_c/Program Files (x86)/Steam/steamapps/common/OmegaStrikers`. Then you should be good to go!
+If it says "AiMiApp is damaged and cannot be opened", run the command below in your terminal. It gives this error because the app is not signed because that costs me $100/yr. Sorry.
+
+```sh
+xattr -c /Applications/AiMiApp.app
+```
+
+Once open, if prompted, you'll want to select `OmegaStrikers.exe` in:
+```
+~/Library/Application Support/CrossOver/Bottles/Omega Strikers/drive_c/Program Files (x86)/Steam/steamapps/common/OmegaStrikers
+```
+Then you should be good to go!
 
 # Updating
 Whenever an update is available, the app will let you know and redirect you to GitHub for it. Just remove the previous app in the Applications folder and drop in the new one. Your database file will be automatically migrated to the new version when launched.
